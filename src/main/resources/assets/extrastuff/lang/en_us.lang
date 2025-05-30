@@ -1,0 +1,23 @@
+#blocks
+
+
+
+tile.extrastuff.sign.name=Sign Back
+
+
+#items
+
+
+
+
+
+
+#Tab
+itemGroup.Extra Stuff=Extra Stuff
+
+#Keys
+
+
+#Tooltips
+
+extrastuff.tooltip.help=[Press SHIFT for more info]

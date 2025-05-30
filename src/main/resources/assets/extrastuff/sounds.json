@@ -1,0 +1,27 @@
+{
+    "gate": 
+    {
+        "category": "block",
+        "sounds": [ "extrastuff:gate" ]
+    },
+    "safetran_type_3":
+    {
+        "category": "block",
+        "sounds": [ "extrastuff:safetran_type_3" ]
+    },
+    "safetran_mechanical":
+    {
+        "category": "block",
+        "sounds": [ "extrastuff:safetran_mechanical" ]
+    },
+    "wch":
+    {
+    	"category": "block",
+    	"sounds": [ "extrastuff:wch" ]
+    },
+	"ped_button":
+    {
+    	"category": "block",
+    	"sounds": [ "extrastuff:ped_button" ]
+    }
+}

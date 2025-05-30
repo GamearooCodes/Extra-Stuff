@@ -1,0 +1,16 @@
+[
+{
+  "modid": "extrastuff",
+  "name": "Extra Stuff",
+  "description": "Extra stuff for RTC & Traffic Control & other mods!",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Gamearoo"],
+  "credits": "",
+  "logoFile": "assets/logo.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]
